@@ -1,0 +1,167 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:pipewire:pipewire:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "alsa-lib-devel",
+      "avahi-devel",
+      "doxygen",
+      "fdk-aac",
+      "fftw-devel",
+      "gcc",
+      "gettext",
+      "graphviz",
+      "libcanberra-devel",
+      "libebur128-devel",
+      "liblc3-devel",
+      "libsndfile-devel",
+      "libusb1-devel",
+      "libuv-devel",
+      "libv4l-devel",
+      "meson >= 0.59.0",
+      "ncurses-devel",
+      "openssl-devel",
+      "pkgconfig",
+      "pkgconfig(bluez)",
+      "pkgconfig(dbus-1)",
+      "pkgconfig(gio-unix-2.0) >= 2.32",
+      "pkgconfig(glib-2.0) >= 2.32",
+      "pkgconfig(gstreamer-1.0) >= 1.10.0",
+      "pkgconfig(gstreamer-allocators-1.0) >= 1.10.0",
+      "pkgconfig(gstreamer-base-1.0) >= 1.10.0",
+      "pkgconfig(gstreamer-net-1.0) >= 1.10.0",
+      "pkgconfig(gstreamer-plugins-base-1.0) >= 1.10.0",
+      "pkgconfig(libudev)",
+      "pkgconfig(vulkan)",
+      "pulseaudio-libs-devel",
+      "python3-docutils",
+      "readline-devel",
+      "sbc-devel",
+      "spandsp-devel",
+      "speexdsp-devel",
+      "systemd",
+      "systemd-devel",
+      "systemd-rpm-macros"
+    ],
+    "Obsoletes": [
+      "jack-audio-connection-kit < 1.9.16-2",
+      "jack-audio-connection-kit-example-clients < 1.9.22",
+      "pipewire-libjack < 0.3.19-2",
+      "pipewire-libpulse < 1.5.85-1"
+    ],
+    "Provides": [
+      "bundled(hidraw)",
+      "pipewire-libjack = 1.5.85-1",
+      "pipewire-libjack(x86-64) = 1.5.85-1"
+    ],
+    "Requires": [
+      "(libdecor-0.so.0()(64bit) if libwayland-client)",
+      "pipewire(x86-64) = 1.5.85-1",
+      "pipewire-jack-audio-connection-kit(x86-64) = 1.5.85-1",
+      "pipewire-jack-audio-connection-kit-libs(x86-64) = 1.5.85-1",
+      "pipewire-libs(x86-64) = 1.5.85-1",
+      "pipewire-session-manager",
+      "rtkit",
+      "systemd"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/pipewire@1.5.85-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "195fac8e36605ea2e87d61a24ba540b75c5a6a97c7aa7e10effde048897b2e89",
+  "metadata_format": 2,
+  "package_dir": "pipewire",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/pipewire.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "pipewire-1.5.85.tar.gz",
+        "gost12": "9527cfc1ac4eaa67121ea43be77d9206df7052306d60a763df7d7668a558a37e",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "pipewire-1.5.85.tar.gz",
+        "remote_url": "https://gitlab.freedesktop.org/pipewire/pipewire/-/archive/1.5.85/pipewire-1.5.85.tar.gz",
+        "sha256": "8ca7613a29730ce49367baf29057ccad0fadc45f0ba657c91b7621078644667f",
+        "size": 2728641,
+        "token": "https://gitlab.freedesktop.org/pipewire/pipewire/-/archive/1.5.85/pipewire-1.5.85.tar.gz",
+        "wanted": "pipewire-1.5.85.tar.gz"
+      },
+      {
+        "dst_name": "pipewire.sysusers",
+        "gost12": "e0265f0489029bf333197c8723db0cded49ed08040745f382e86d6d6491a9cef",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "pipewire.sysusers",
+        "remote_url": "https://src.fedoraproject.org/rpms/pipewire/raw/rawhide/f/pipewire.sysusers",
+        "sha256": "49d3bbef87c2cf21e49479e044dd7cd4fc7457d551266914e86d9a45c2b3d984",
+        "size": 132,
+        "token": "https://src.fedoraproject.org/rpms/pipewire/raw/rawhide/f/pipewire.sysusers",
+        "wanted": "pipewire.sysusers"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 2,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.5.85-1",
+    "gost12": "cd6d80e020f61a96d19570a28af98a1f11517078df39da6cebd292af942cd556",
+    "license": "MIT",
+    "name_tag": "pipewire",
+    "preprocessed_sha256": "ab82e1196fe9f823fd13147d32c5848cca6195f0eb5afdb63491fd4eca322527",
+    "release": "1",
+    "sha256": "c6e0ab33cf0f6854d01502c5dc472d4ed1c0e2a4690df6047069bbc0aba1b622",
+    "summary": "Media sharing server",
+    "url": "https://pipewire.org/",
+    "version": "1.5.85"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "gitlab.freedesktop.org",
+      "pipewire.org",
+      "src.fedoraproject.org"
+    ]
+  }
+}

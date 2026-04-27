@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pipewire.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "pipewire",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "pipewire"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.5.85-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c6e0ab33cf0f6854d01502c5dc472d4ed1c0e2a4690df6047069bbc0aba1b622"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "195fac8e36605ea2e87d61a24ba540b75c5a6a97c7aa7e10effde048897b2e89"
+        }
+      ],
+      "purl": "pkg:rpm/pipewire@1.5.85-1",
+      "type": "library",
+      "version": "1.5.85-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8ca7613a29730ce49367baf29057ccad0fadc45f0ba657c91b7621078644667f"
+        }
+      ],
+      "name": "pipewire-1.5.85.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://gitlab.freedesktop.org/pipewire/pipewire/-/archive/1.5.85/pipewire-1.5.85.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pipewire-1.5.85.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "49d3bbef87c2cf21e49479e044dd7cd4fc7457d551266914e86d9a45c2b3d984"
+        }
+      ],
+      "name": "pipewire.sysusers",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/pipewire/raw/rawhide/f/pipewire.sysusers"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pipewire.sysusers"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pipewire.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "pipewire",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "pipewire"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.5.85-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c6e0ab33cf0f6854d01502c5dc472d4ed1c0e2a4690df6047069bbc0aba1b622"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "195fac8e36605ea2e87d61a24ba540b75c5a6a97c7aa7e10effde048897b2e89"
+        }
+      ],
+      "purl": "pkg:rpm/pipewire@1.5.85-1",
+      "type": "library",
+      "version": "1.5.85-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

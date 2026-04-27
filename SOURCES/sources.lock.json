@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 2,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "pipewire-1.5.85.tar.gz",
+      "gost12": "9527cfc1ac4eaa67121ea43be77d9206df7052306d60a763df7d7668a558a37e",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "pipewire-1.5.85.tar.gz",
+      "remote_url": "https://gitlab.freedesktop.org/pipewire/pipewire/-/archive/1.5.85/pipewire-1.5.85.tar.gz",
+      "sha256": "8ca7613a29730ce49367baf29057ccad0fadc45f0ba657c91b7621078644667f",
+      "size": 2728641,
+      "token": "https://gitlab.freedesktop.org/pipewire/pipewire/-/archive/1.5.85/pipewire-1.5.85.tar.gz",
+      "wanted": "pipewire-1.5.85.tar.gz"
+    },
+    {
+      "dst_name": "pipewire.sysusers",
+      "gost12": "e0265f0489029bf333197c8723db0cded49ed08040745f382e86d6d6491a9cef",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "pipewire.sysusers",
+      "remote_url": "https://src.fedoraproject.org/rpms/pipewire/raw/rawhide/f/pipewire.sysusers",
+      "sha256": "49d3bbef87c2cf21e49479e044dd7cd4fc7457d551266914e86d9a45c2b3d984",
+      "size": 132,
+      "token": "https://src.fedoraproject.org/rpms/pipewire/raw/rawhide/f/pipewire.sysusers",
+      "wanted": "pipewire.sysusers"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "pipewire",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.5.85-1",
+    "name": "pipewire",
+    "release": "1",
+    "version": "1.5.85"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "pipewire.spec",
+    "gost12": "cd6d80e020f61a96d19570a28af98a1f11517078df39da6cebd292af942cd556",
+    "preprocessed_sha256": "ab82e1196fe9f823fd13147d32c5848cca6195f0eb5afdb63491fd4eca322527",
+    "sha256": "c6e0ab33cf0f6854d01502c5dc472d4ed1c0e2a4690df6047069bbc0aba1b622"
+  }
+}
